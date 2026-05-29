@@ -13,8 +13,8 @@
   },
   "type": "module",
   "scripts": {
-    "dev:story": "turbo run dev --filter=@workspace/storybook",
-    "build:story": "turbo run build --filter=@workspace/storybook",
+    "dev:web": "turbo run dev --filter=@workspace/web",
+    "build:web": "turbo run build --filter=@workspace/web",
     "format": "oxfmt",
     "lint": "oxlint --no-error-on-unmatched-pattern --fix --fix-suggestions --fix-dangerously && eslint --fix",
     "format:check": "oxfmt --check",

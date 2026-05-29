@@ -18,7 +18,7 @@
   "exports": {
     ".": "./src/index.ts",
     "./icons": "./src/icons.ts",
-    "./global.css": "./src/index.css",
+    "./index.css": "./src/index.css",
     "./postcss.config": "./postcss.config.js"
   },
   "scripts": {

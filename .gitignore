@@ -1,4 +1,16 @@
+# Install
 node_modules/
+
+# Build
 dist/
+
+# Cache
 .turbo/
 .DS_Store
+
+# Log Files
+*.log
+
+# Local Files
+*.local
+.env

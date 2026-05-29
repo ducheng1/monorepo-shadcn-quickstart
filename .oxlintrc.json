@@ -22,7 +22,7 @@
   },
   "jsPlugins": ["@e18e/eslint-plugin"],
   "rules": {
-    "e18e/prefer-includes": "error",
+    "e18e/ban-dependencies": "error",
     "curly": ["error", "all"],
     "func-style": [
       "error",
@@ -34,6 +34,7 @@
     "no-await-in-loop": "error",
     "no-else-return": ["error", { "allowElseIf": false }],
     "no-empty": "error",
+    "no-unused-vars": "error",
     "no-undef": "error",
     "no-undefined": "error",
     "no-var": "error",
@@ -46,7 +47,6 @@
       "error",
       { "allow": "as-needed", "extensions": ["jsx", "tsx"] }
     ],
-    "react/display-name": "error",
-    "react-perf/jsx-no-new-function-as-prop": "error"
+    "react/display-name": "error"
   }
 }

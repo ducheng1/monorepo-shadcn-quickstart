@@ -1,6 +1,6 @@
 {
-  "name": "@workspace/storybook",
-  "version": "0.0.0",
+  "name": "@workspace/web",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,14 +9,19 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@workspace/ui": "workspace:*",
     "react": "catalog:",
     "react-dom": "catalog:"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "catalog:",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@vitejs/plugin-react": "catalog:",
+    "@workspace/tsconfig": "workspace:*",
+    "postcss": "catalog:",
+    "tailwindcss": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:"
   }

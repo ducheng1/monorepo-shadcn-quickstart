@@ -2,10 +2,9 @@
   "extends": "@workspace/tsconfig/node.json",
   "compilerOptions": {
     "paths": {
-      "@/*": ["./src/*"],
-      "@workspace/utils": ["./src/index.ts"]
+      "@/*": ["./src/*"]
     }
   },
   "include": ["src"],
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules", "dist"]
 }

@@ -55,5 +55,7 @@
   "json.schemaDownload.trustedDomains": {
     "https://ui.shadcn.com": true,
     "https://turborepo.dev": true
-  }
+  },
+  "js/ts.tsdk.path": "node_modules/typescript/lib",
+  "unocss.disable": true
 }

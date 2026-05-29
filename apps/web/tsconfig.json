@@ -1,0 +1,14 @@
+{
+  "extends": "@workspace/tsconfig/web.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.tsbuildinfo",
+    "paths": {
+      "@workspace/ui/*": ["../packages/ui/src/index.ts"],
+      "@workspace/utils/*": ["../packages/utils/src/index.ts"],
+      "@/*": ["./src/*"]
+    },
+    "types": ["vite/client"]
+  },
+  "include": ["src", "vite.config.ts"],
+  "exclude": ["node_modules", "dist"]
+}

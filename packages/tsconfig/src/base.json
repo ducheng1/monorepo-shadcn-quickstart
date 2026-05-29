@@ -16,6 +16,7 @@
     "strict": true,
     "target": "ES2023",
     "allowImportingTsExtensions": false,
-    "allowJs": true
+    "allowJs": true,
+    "noEmit": true
   }
 }

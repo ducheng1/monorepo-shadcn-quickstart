@@ -1,0 +1,46 @@
+{
+  "name": "@workspace/ui",
+  "version": "1.0.0",
+  "private": true,
+  "bugs": {
+    "url": "https://github.com/ducheng1/monorepo-shadcn-quickstart/issues"
+  },
+  "license": "Apache-2.0",
+  "author": "ducheng1<w729567588@163.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ducheng1/monorepo-shadcn-quickstart",
+    "directory": "packages/ui"
+  },
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./icons": "./src/icons.ts",
+    "./global.css": "./src/index.css",
+    "./postcss.config": "./postcss.config.js"
+  },
+  "scripts": {
+    "generate:icons": "node ./scripts/import-lucide.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@base-ui/react": "catalog:",
+    "@workspace/utils": "workspace:*",
+    "lucide-react": "catalog:",
+    "react": "catalog:",
+    "shadcn": "catalog:",
+    "tailwindcss": "catalog:",
+    "tw-animate-css": "catalog:"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@workspace/tsconfig": "workspace:*",
+    "postcss": "catalog:",
+    "typescript": "catalog:"
+  },
+  "styles": "./src/index.css"
+}

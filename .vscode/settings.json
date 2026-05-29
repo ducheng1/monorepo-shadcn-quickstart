@@ -1,12 +1,16 @@
 {
+  // disable useless linters
+  "css.validate": false,
   "prettier.enable": false,
+  // enanble oxc
   "oxc.enable": true,
   "editor.formatOnSave": true,
   "editor.formatOnPaste": true,
-  "editor.defaultFormatter": "oxc.oxc-vscode",
   "editor.codeActionsOnSave": {
     "source.fixAll.oxc": "always"
   },
+  // default formatters
+  "editor.defaultFormatter": "oxc.oxc-vscode",
   "[json]": {
     "editor.defaultFormatter": "oxc.oxc-vscode"
   },
@@ -25,9 +29,31 @@
   "[typescriptreact]": {
     "editor.defaultFormatter": "oxc.oxc-vscode"
   },
+  "[css]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "[tailwindcss]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
   "[yaml]": {
     "editor.defaultFormatter": "oxc.oxc-vscode"
   },
+  // enable eslint for files that oxlint can't parse
   "eslint.enable": true,
-  "eslint.validate": ["yaml"]
+  "eslint.validate": ["yaml", "json"],
+  // exclude files from search
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "pnpm-lock.yaml": true
+  },
+  // associations
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  "cSpell.words": ["oklch", "oxlint", "oxfmt"],
+  "json.schemaDownload.trustedDomains": {
+    "https://ui.shadcn.com": true,
+    "https://turborepo.dev": true
+  }
 }

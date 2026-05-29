@@ -13,13 +13,17 @@
   },
   "type": "module",
   "scripts": {
-    "lint": "oxlint --fix --fix-suggestions --fix-dangerously && eslint --fix",
-    "lint:check": "oxlint && eslint",
+    "build:story": "turbo run build --filter=@workspace/storybook",
+    "commit": "git add . && czg",
+    "dev:story": "turbo run dev --filter=@workspace/storybook",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
+    "lint": "oxlint --fix --fix-suggestions --fix-dangerously && eslint --fix",
+    "lint:check": "oxlint && eslint",
     "preinstall": "npx only-allow pnpm",
-    "commit": "git add . && czg",
-    "prepare": "husky"
+    "prepare": "husky",
+    "typecheck": "turbo run typecheck",
+    "up": "bunx taze minor -wIr"
   },
   "devDependencies": {
     "@commitlint/cli": "catalog:",
@@ -33,7 +37,8 @@
     "husky": "catalog:",
     "nano-staged": "catalog:",
     "oxfmt": "catalog:",
-    "oxlint": "catalog:"
+    "oxlint": "catalog:",
+    "turbo": "catalog:"
   },
   "nano-staged": {
     "*": [
@@ -45,5 +50,5 @@
     "node": ">=24",
     "pnpm": ">=10"
   },
-  "packageManager": "pnpm@10.33.4"
+  "packageManager": "pnpm@10.34.1"
 }

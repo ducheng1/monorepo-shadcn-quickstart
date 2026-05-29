@@ -1,3 +1,19 @@
 {
-  "name": "@msq/tsconfig"
+  "name": "@workspace/tsconfig",
+  "version": "1.0.0",
+  "private": true,
+  "bugs": {
+    "url": "https://github.com/ducheng1/monorepo-shadcn-quickstart/issues"
+  },
+  "license": "Apache-2.0",
+  "author": "ducheng1<w729567588@163.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ducheng1/monorepo-shadcn-quickstart",
+    "directory": "packages/tsconfig"
+  },
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  }
 }

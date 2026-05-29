@@ -7,7 +7,7 @@ const scopes = []
 packages.forEach((pkg) => {
   const dirs = fs.readdirSync(pkg)
   dirs.forEach(
-    (dir) => fs.statSync(`${pkg}/${dir}`).isDirectory() && scopes.push(pkg),
+    (dir) => fs.statSync(`${pkg}/${dir}`).isDirectory() && scopes.push(dir),
   )
 })
 

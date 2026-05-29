@@ -4,5 +4,12 @@
   "printWidth": 80,
   "semi": false,
   "singleQuote": true,
-  "quoteProps": "as-needed"
+  "quoteProps": "as-needed",
+  "sortTailwindcss": {
+    "stylesheet": "./packages/ui/src/styles/tailwind.css",
+    "functions": ["clsx", "cn", "cva"]
+  },
+  "sortPackageJson": {
+    "sortScripts": true
+  }
 }

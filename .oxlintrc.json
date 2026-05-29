@@ -1,6 +1,14 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["typescript", "unicorn", "oxc"],
+  "plugins": [
+    "typescript",
+    "unicorn",
+    "oxc",
+    "eslint",
+    "import",
+    "react",
+    "react-perf"
+  ],
   "env": {
     "builtin": true,
     "node": true,
@@ -14,6 +22,31 @@
   },
   "jsPlugins": ["@e18e/eslint-plugin"],
   "rules": {
-    "e18e/prefer-includes": "error"
+    "e18e/prefer-includes": "error",
+    "curly": ["error", "all"],
+    "func-style": [
+      "error",
+      "declaration",
+      { "overrides": { "namedExports": "declaration" } }
+    ],
+    "max-depth": ["error", { "max": 3 }],
+    "no-alert": "error",
+    "no-await-in-loop": "error",
+    "no-else-return": ["error", { "allowElseIf": false }],
+    "no-empty": "error",
+    "no-undef": "error",
+    "no-undefined": "error",
+    "no-var": "error",
+    "prefer-const": "error",
+    "prefer-arrow-callback": "error",
+    "import/consistent-type-specifier-style": ["error", "prefer-top-level"],
+    "import/newline-after-import": "error",
+    "import/no-commonjs": "error",
+    "react/jsx-filename-extension": [
+      "error",
+      { "allow": "as-needed", "extensions": ["jsx", "tsx"] }
+    ],
+    "react/display-name": "error",
+    "react-perf/jsx-no-new-function-as-prop": "error"
   }
 }

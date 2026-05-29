@@ -18,7 +18,6 @@ catalog:
   '@types/react': ^19.2.15
   '@types/react-dom': ^19.2.3
   '@vitejs/plugin-react': ^6.0.1
-  '@workspace/ui': workspac
   class-variance-authority: ^0.7.1
   clsx: ^2.1.1
   cz-git: ^1.13.1

@@ -9,7 +9,5 @@
     "stylesheet": "./packages/ui/src/styles/tailwind.css",
     "functions": ["clsx", "cn", "cva"]
   },
-  "sortPackageJson": {
-    "sortScripts": true
-  }
+  "sortPackageJson": true
 }

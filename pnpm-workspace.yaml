@@ -1,0 +1,22 @@
+shellEmulator: true
+trustPolicy: no-downgrade
+trustPolicyExclude:
+  - tinyexec@1.2.2
+
+packages:
+  - packages/*
+  - apps/*
+
+catalog:
+  '@commitlint/cli': ^21.0.1
+  '@commitlint/config-conventional': ^21.0.1
+  '@e18e/eslint-plugin': ^0.5.0
+  cz-git: ^1.13.1
+  czg: ^1.13.1
+  eslint: ^10.4.0
+  eslint-plugin-oxlint: ^1.67.0
+  eslint-plugin-pnpm: ^1.6.1
+  husky: ^9.1.7
+  nano-staged: ^1.0.2
+  oxfmt: ^0.52.0
+  oxlint: ^1.67.0
